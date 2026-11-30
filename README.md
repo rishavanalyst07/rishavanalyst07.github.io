@@ -17,7 +17,7 @@
     <img src="https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=githubpages&logoColor=white">
   </a>
 
-  <a href="https://rishavanalyst07.github.io/assets/Rishav_Gusain_2026.pdf">
+  <a href="https://rishavanalyst07.github.io/assets/Rishav_Microsoft_certified_Analytics_Associate_30-Nov-2026.pdf">
     <img src="https://img.shields.io/badge/Resume-4285F4?style=for-the-badge&logo=googledrive&logoColor=white">
   </a>
 </p>
